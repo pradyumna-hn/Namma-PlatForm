@@ -1,0 +1,99 @@
+{
+  "stations": [
+    {
+      "stationCode": "MYS",
+      "stationName": "ಮೈಸೂರು",
+      "stationNameEn": "Mysuru",
+      "platforms": 6,
+      "isSmallStation": true
+    },
+    {
+      "stationCode": "MND",
+      "stationName": "ಮಂಡ್ಯ",
+      "stationNameEn": "Mandya",
+      "platforms": 3,
+      "isSmallStation": true
+    },
+    {
+      "stationCode": "MAD",
+      "stationName": "ಮದ್ದೂರು",
+      "stationNameEn": "Maddur",
+      "platforms": 2,
+      "isSmallStation": true
+    }
+  ],
+  "trains": [
+    {
+      "trainNumber": "16021",
+      "trainName": "ಶತಾಬ್ದಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+      "trainNameEn": "Shatabdi Express",
+      "scheduledArrival": "07:45",
+      "platformNumber": 1,
+      "stationCode": "MYS",
+      "coachSequence": ["ENG", "CC", "CC", "PC", "CC", "CC", "CC"],
+      "generalCoachPositions": [],
+      "ladiesCoachPosition": -1,
+      "announcementKannada": "ಗಮನಿಸಿ. ಶತಾಬ್ದಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್ ರೈಲು 1 ನೇ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್‌ಗೆ ಬರಲಿದೆ. ದಯವಿಟ್ಟು ನಿಮ್ಮ ಕೋಚ್ ಸಂಖ್ಯೆಯನ್ನು ಪರಿಶೀಲಿಸಿ."
+    },
+    {
+      "trainNumber": "16232",
+      "trainName": "ಕಾವೇರಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+      "trainNameEn": "Cauvery Express",
+      "scheduledArrival": "08:20",
+      "platformNumber": 2,
+      "stationCode": "MYS",
+      "coachSequence": ["ENG", "GEN", "GEN", "LADIES", "S1", "S2", "S3", "S4", "A1", "PANTRY"],
+      "generalCoachPositions": [1, 2],
+      "ladiesCoachPosition": 3,
+      "announcementKannada": "ಗಮನಿಸಿ. ಕಾವೇರಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್ ರೈಲು 2 ನೇ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್‌ಗೆ ಬರಲಿದೆ. ಸಾಮಾನ್ಯ ಬೋಗಿ 2 ನೇ ಮತ್ತು 3 ನೇ ಸ್ಥಾನದಲ್ಲಿ ಇರುತ್ತದೆ. ಮಹಿಳಾ ಬೋಗಿ 4 ನೇ ಸ್ಥಾನದಲ್ಲಿ ಇರುತ್ತದೆ."
+    },
+    {
+      "trainNumber": "12614",
+      "trainName": "ಮೈಸೂರು ಕೆಎಸ್‌ಆರ್ ಬೆಂಗಳೂರು ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+      "trainNameEn": "Mysuru-KSR Bengaluru Express",
+      "scheduledArrival": "09:05",
+      "platformNumber": 1,
+      "stationCode": "MND",
+      "coachSequence": ["ENG", "GEN", "LADIES", "S1", "S2", "S3", "S4", "A1"],
+      "generalCoachPositions": [1],
+      "ladiesCoachPosition": 2,
+      "announcementKannada": "ಗಮನಿಸಿ. ಮೈಸೂರು ಕೆಎಸ್‌ಆರ್ ಬೆಂಗಳೂರು ಎಕ್ಸ್‌ಪ್ರೆಸ್ ರೈಲು 1 ನೇ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್‌ಗೆ ಬರಲಿದೆ. ಸಾಮಾನ್ಯ ಬೋಗಿ 2 ನೇ ಸ್ಥಾನದಲ್ಲಿ ಇರುತ್ತದೆ. ಮಹಿಳಾ ಬೋಗಿ 3 ನೇ ಸ್ಥಾನದಲ್ಲಿ ಇರುತ್ತದೆ."
+    },
+    {
+      "trainNumber": "17307",
+      "trainName": "ಬಸವ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+      "trainNameEn": "Basava Express",
+      "scheduledArrival": "10:15",
+      "platformNumber": 2,
+      "stationCode": "MND",
+      "coachSequence": ["ENG", "GEN", "GEN", "LADIES", "S1", "S2", "S3", "S4", "S5", "A1"],
+      "generalCoachPositions": [1, 2],
+      "ladiesCoachPosition": 3,
+      "announcementKannada": "ಗಮನಿಸಿ. ಬಸವ ಎಕ್ಸ್‌ಪ್ರೆಸ್ ರೈಲು 2 ನೇ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್‌ಗೆ ಬರಲಿದೆ. ಸಾಮಾನ್ಯ ಬೋಗಿ 2 ನೇ ಮತ್ತು 3 ನೇ ಸ್ಥಾನದಲ್ಲಿ ಇರುತ್ತದೆ. ಮಹಿಳಾ ಬೋಗಿ 4 ನೇ ಸ್ಥಾನದಲ್ಲಿ ಇರುತ್ತದೆ."
+    },
+    {
+      "trainNumber": "16535",
+      "trainName": "ಗೋಲ್ ಗುಂಬಜ್ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+      "trainNameEn": "Gol Gumbaz Express",
+      "scheduledArrival": "11:10",
+      "platformNumber": 1,
+      "stationCode": "MAD",
+      "coachSequence": ["ENG", "GEN", "LADIES", "S1", "S2", "S3", "S4", "S5", "A1", "A2", "PANTRY"],
+      "generalCoachPositions": [1],
+      "ladiesCoachPosition": 2,
+      "announcementKannada": "ಗಮನಿಸಿ. ಗೋಲ್ ಗುಂಬಜ್ ಎಕ್ಸ್‌ಪ್ರೆಸ್ ರೈಲು 1 ನೇ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್‌ಗೆ ಬರಲಿದೆ. ಸಾಮಾನ್ಯ ಬೋಗಿ 2 ನೇ ಸ್ಥಾನದಲ್ಲಿ ಇರುತ್ತದೆ. ಮಹಿಳಾ ಬೋಗಿ 3 ನೇ ಸ್ಥಾನದಲ್ಲಿ ಇರುತ್ತದೆ."
+    },
+    {
+      "trainNumber": "16215",
+      "trainName": "ಚಾಮುಂಡಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+      "trainNameEn": "Chamundi Express",
+      "scheduledArrival": "12:30",
+      "platformNumber": 2,
+      "stationCode": "MAD",
+      "coachSequence": ["ENG", "GEN", "GEN", "LADIES", "S1", "S2", "S3", "CC"],
+      "generalCoachPositions": [1, 2],
+      "ladiesCoachPosition": 3,
+      "announcementKannada": "ಗಮನಿಸಿ. ಚಾಮುಂಡಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್ ರೈಲು 2 ನೇ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್‌ಗೆ ಬರಲಿದೆ. ಸಾಮಾನ್ಯ ಬೋಗಿ 2 ನೇ ಮತ್ತು 3 ನೇ ಸ್ಥಾನದಲ್ಲಿ ಇರುತ್ತದೆ. ಮಹಿಳಾ ಬೋಗಿ 4 ನೇ ಸ್ಥಾನದಲ್ಲಿ ಇರುತ್ತದೆ."
+    }
+  ]
+}

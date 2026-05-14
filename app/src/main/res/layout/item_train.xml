@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/spacing_md">
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cardTrain"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:cardBackgroundColor="@color/colorSurface"
+        app:cardCornerRadius="@dimen/corner_sm"
+        app:cardElevation="@dimen/elevation_card"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="@dimen/spacing_md">
+
+            <View
+                android:id="@+id/viewStripe"
+                android:layout_width="@dimen/stripe_width"
+                android:layout_height="0dp"
+                android:background="@color/colorPrimary"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/textTrainName"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/spacing_md"
+                android:layout_marginEnd="@dimen/spacing_md"
+                android:textColor="@color/colorPrimary"
+                android:textSize="@dimen/text_train_title"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toStartOf="@+id/textPlatformBadge"
+                app:layout_constraintStart_toEndOf="@id/viewStripe"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/textTrainNumber"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/spacing_md"
+                android:layout_marginTop="@dimen/spacing_xs"
+                android:layout_marginEnd="@dimen/spacing_md"
+                android:textColor="@color/textPrimary"
+                android:textSize="@dimen/text_body"
+                app:layout_constraintEnd_toStartOf="@id/textPlatformBadge"
+                app:layout_constraintStart_toEndOf="@id/viewStripe"
+                app:layout_constraintTop_toBottomOf="@id/textTrainName" />
+
+            <TextView
+                android:id="@+id/textArrival"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/spacing_md"
+                android:layout_marginTop="@dimen/spacing_xs"
+                android:layout_marginEnd="@dimen/spacing_md"
+                android:textColor="@color/textPrimary"
+                android:textSize="@dimen/text_body"
+                app:layout_constraintEnd_toStartOf="@id/textPlatformBadge"
+                app:layout_constraintStart_toEndOf="@id/viewStripe"
+                app:layout_constraintTop_toBottomOf="@id/textTrainNumber" />
+
+            <TextView
+                android:id="@+id/textPlatformBadge"
+                android:layout_width="@dimen/badge_size"
+                android:layout_height="@dimen/badge_size"
+                android:background="@drawable/platform_badge_background"
+                android:gravity="center"
+                android:textColor="@color/colorPrimary"
+                android:textSize="@dimen/text_platform_badge"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/buttonViewCoaches"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/spacing_md"
+                android:layout_marginTop="@dimen/spacing_md"
+                android:layout_marginEnd="@dimen/spacing_xs"
+                android:minHeight="@dimen/touch_target"
+                android:text="@string/view_coaches"
+                android:textColor="@color/colorPrimary"
+                app:layout_constraintEnd_toStartOf="@+id/buttonAnnounce"
+                app:layout_constraintStart_toEndOf="@id/viewStripe"
+                app:layout_constraintTop_toBottomOf="@id/textArrival" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/buttonAnnounce"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/spacing_xs"
+                android:minHeight="@dimen/touch_target"
+                android:text="@string/announce"
+                android:textColor="@color/colorPrimary"
+                app:layout_constraintBaseline_toBaselineOf="@id/buttonViewCoaches"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@id/buttonViewCoaches" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.google.android.material.card.MaterialCardView>
+</androidx.constraintlayout.widget.ConstraintLayout>
